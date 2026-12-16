@@ -39,4 +39,5 @@ python src/main.py          # everything at once
 - **Data types:** `str`, `int`, `float`, `bool`, `None`, and converting between them.
 - **Lists** are ordered and *mutable* (can change): `append`, `insert`, `remove`, `pop`, slicing, `sorted`.
 - **Tuples** are ordered and *immutable* (cannot change): good for fixed data, unpacking, returning several values.
-- A list of tuples is a simple way to store records, as in the marks tracker.
+- A list of tuples is a simple way to store records, as in the marks tracker....
+- 
